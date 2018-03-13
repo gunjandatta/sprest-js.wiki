@@ -1,0 +1,1 @@
+Refer to the [SharePoint REST Framework](https://gunjandatta.github.io/) for an overview of this library.
